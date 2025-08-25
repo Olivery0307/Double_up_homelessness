@@ -1,0 +1,96 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Credentials and sensitive files
+*.json
+!package*.json
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+*.env.*
+config.ini
+credentials.txt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.dbp
+*.mdb
+*.accdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Large data files (uncomment if you have large datasets)
+# *.csv
+# *.xlsx
+# *.xls
+# data/
+# datasets/
+
+# Tableau files (keeping .twb files but ignoring temp files)
+*.tde
+*.tds~
+*.twb~
+*.hyper
+*.extract
+
+# SQL dumps and backups
+*.sql.bak
+*.dump
